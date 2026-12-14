@@ -1,0 +1,8 @@
+{
+  "version": "initial_a5_rule",
+  "case_sensitive": false,
+  "match": "word starts with a listed stem, OR Event equals 652",
+  "stems": ["clean", "wash", "saniti", "sanita", "unjam", "jam", "unclog", "clog", "blockage", "maintenan", "repair", "servic", "adjust", "troubleshoot", "lubricat"],
+  "event_codes": ["652"],
+  "meaning": "Candidate retrieval only; a match is not a confirmed task label."
+}

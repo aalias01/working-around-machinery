@@ -1,0 +1,2 @@
+# Preserve the bytes and line endings checked against the OSHA extraction audit.
+data/input/manufacturing_2024.csv -text whitespace=-blank-at-eol,cr-at-eol

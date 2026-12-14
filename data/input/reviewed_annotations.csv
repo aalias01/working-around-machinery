@@ -1,0 +1,151 @@
+ID,search_flag,eligibility,task,interaction,motion_documentation,isolation_documentation,guarding_documentation,interaction_group,review_phase
+2024109737,True,relevant,maintenance,Finger caught in the chain belt as the motor activated,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241211227,True,relevant,maintenance,Rotating ribbon mixer lacerated hand,clearly stated,not mentioned,not mentioned,Part contact,batch review
+20241211255,True,relevant,maintenance,Finger contacted the inner jug during reassembly,clearly stated,not mentioned,not mentioned,Part contact,batch review
+2024087541,True,relevant,maintenance,"Finger injured by the auger, contact mechanism unclear",not mentioned,not mentioned,not mentioned,Unclear,batch review
+20241211613,True,unclear,,,,,,,coached pilot
+2024109691,True,relevant,maintenance,Fingertip caught when the spool cycled,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",coached pilot
+2024075975,True,relevant,jam clearing,unclear,not mentioned,not mentioned,not mentioned,Unclear,coached pilot
+2024098411,True,relevant,maintenance,Fingertip caught by a closing valve,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",coached pilot
+2024076966,True,relevant,maintenance,Fall from catwalk while repairing auger,not mentioned,not mentioned,not mentioned,Fall,coached pilot
+2024021663,True,relevant,cleaning,Moving rollers caught the rag and pulled the worker's hand into the press,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",coached pilot
+2024032846,True,relevant,maintenance,Finger caught by blender column dumper,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",coached pilot
+20241110225,True,unclear,,,,,,,batch review
+2024010041,True,relevant,maintenance,Finger crushed in clam shell during belt adjustment,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024042881,True,relevant,maintenance,Finger pulled by mandrel during changeout,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024087039,True,relevant,maintenance,Fingers crushed by the part being removed and replaced,not mentioned,clearly stated,not mentioned,"Caught, pulled in, or crushed",batch review
+2024098482,True,relevant,maintenance,"Finger injured by cookie depositor, contact mechanism unclear",not mentioned,not mentioned,not mentioned,Unclear,batch review
+2024042932,True,relevant,jam clearing,Hot mud and steam sprayed from blocked pump,not mentioned,not mentioned,not mentioned,Substance or energy exposure,batch review
+2024010224,True,relevant,maintenance,Hand caught in filler pinch point,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024054656,True,relevant,maintenance,Leaking grease-gun hose injected grease into hand,not mentioned,not mentioned,not mentioned,Substance or energy exposure,batch review
+20241110379,True,out of scope,,,,,,,batch review
+2024075879,True,relevant,maintenance,High-pressure fluid from replaced hose punctured skin,not mentioned,not mentioned,not mentioned,Substance or energy exposure,batch review
+2024010216,True,relevant,maintenance,Hand pulled into rotating turret,clearly stated,not mentioned,mentioned but unclear,"Caught, pulled in, or crushed",batch review
+2024021413,True,relevant,maintenance,Glove caught and pulled finger into the clamp die,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024010922,True,relevant,maintenance,Fall brought finger into an equipment pinch point,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024065734,True,relevant,cleaning,Piece of grinder lacerated finger during sanitation,not mentioned,not mentioned,not mentioned,Part contact,batch review
+2024087289,True,unclear,,,,,,,batch review
+20241211551,True,relevant,maintenance,Core shooter cycled and crushed leg during equipment change,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024053803,True,relevant,maintenance,Spring released stored energy and pinched finger,clearly stated,clearly stated,not mentioned,"Caught, pulled in, or crushed",batch review
+2024098548,True,unclear,,,,,,,batch review
+20241110499,True,out of scope,,,,,,,batch review
+2024032651,True,relevant,maintenance,Fall while trying to reach a palletizer sensor,not mentioned,not mentioned,not mentioned,Fall,batch review
+20241110500,True,relevant,maintenance,Hand caught in chain during guide-wheel adjustment,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024043514,True,relevant,maintenance,Finger pulled into conveyor sprocket,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024032068,True,unclear,,,,,,,batch review
+2024032159,True,unclear,,,,,,,batch review
+2024086995,True,relevant,cleaning,Hand caught in conveyor belt while cleaning machine,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024054571,True,out of scope,,,,,,,batch review
+2024032539,True,relevant,maintenance,Spinning impeller caught finger during feeder change,clearly stated,not mentioned,mentioned but unclear,"Caught, pulled in, or crushed",batch review
+2024076717,True,relevant,maintenance,Moving cylinder pinched finger between equipment holes,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024109714,True,relevant,maintenance,Viewing cylinder exploded during post-repair testing,not mentioned,not mentioned,not mentioned,Substance or energy exposure,batch review
+2024054315,True,unclear,,,,,,,batch review
+2024075940,True,relevant,maintenance,Fingers crushed in crimping mechanism during repair,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241110453,True,relevant,maintenance,Moving drive chain caught thumb during lubrication,clearly stated,not mentioned,clearly stated,"Caught, pulled in, or crushed",batch review
+2024088072,True,relevant,cleaning,Running conveyor pulled fingers toward a metal edge during cleaning,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024075967,True,relevant,maintenance,Hose failure released hot water and steam during maintenance,not mentioned,not mentioned,not mentioned,Substance or energy exposure,batch review
+20241211768,True,relevant,maintenance,Hot water and steam released while worker loosened cover bolts,not mentioned,not mentioned,mentioned but unclear,Substance or energy exposure,batch review
+2024054330,True,relevant,maintenance,Platform lowered and caught leg against floor after saw change,clearly stated,mentioned but unclear,not mentioned,"Caught, pulled in, or crushed",batch review
+2024021410,True,out of scope,,,,,,,batch review
+20241211064,True,relevant,maintenance,Fingers contacted draw rollers during troubleshooting,not mentioned,not mentioned,clearly stated,Part contact,batch review
+2024076259,True,unclear,,,,,,,batch review
+2024053982,True,relevant,jam clearing,Finger caught between gate and machine while removing lodged part,not mentioned,not mentioned,mentioned but unclear,"Caught, pulled in, or crushed",batch review
+20241211439,True,unclear,,,,,,,batch review
+2024109790,True,relevant,maintenance,Finger injured as leaking hydraulic ram retracted,clearly stated,not mentioned,not mentioned,Unclear,batch review
+2024021197,True,relevant,cleaning,Hand caught between conveyor wheel and moving pipe while cleaning,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024109724,True,relevant,jam clearing,Filling machine actuated during clog clearing and injured fingertip,clearly stated,not mentioned,not mentioned,Unclear,batch review
+2024043022,True,relevant,maintenance,Slide moved and pinned forearm after worker freed the shot pin,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241110317,True,relevant,cleaning,"Finger injured while removing crumbs, contact mechanism unclear",not mentioned,not mentioned,not mentioned,Unclear,batch review
+2024054731,True,relevant,maintenance,Finger pinched between chain and mold during adjustment,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024064830,True,relevant,maintenance,Finger contacted chain and was injured by drive sprocket during lubrication,not mentioned,not mentioned,not mentioned,Part contact,batch review
+2024098880,True,unclear,,,,,,,batch review
+2024065184,True,relevant,cleaning|jam clearing,Fingers caught in auger at dispensing head,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024021076,True,relevant,cleaning,Fingers caught between gauging roller and conveyor belt,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024010497,True,relevant,maintenance,Safety gate closed on finger during roller adjustment,clearly stated,not mentioned,clearly stated,"Caught, pulled in, or crushed",batch review
+20241110693,True,relevant,maintenance,Scalding liquid leaked from tank onto worker during troubleshooting,not mentioned,not mentioned,not mentioned,Substance or energy exposure,batch review
+2024109272,True,unclear,,,,,,,batch review
+20241110998,True,relevant,cleaning|jam clearing,Rollers kept moving after shutoff and caught finger during hose cleaning,clearly stated,clearly stated,clearly stated,"Caught, pulled in, or crushed",batch review
+2024010767,True,relevant,cleaning,Rag caught on drum and pulled finger into point of operation,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024043420,True,relevant,maintenance,Machine activated and trapped worker between beam and wood,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241211225,True,relevant,jam clearing,"Hair and air ejected through access door, knocking worker from bin",not mentioned,not mentioned,mentioned but unclear,Fall,batch review
+2024098646,True,unclear,,,,,,,batch review
+20241211452,True,unclear,,,,,,,batch review
+20241111011,True,relevant,jam clearing,Crimper cycled and crushed fingers against metal tube during clearing,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241211754,True,unclear,,,,,,,batch review
+20241010022,True,relevant,jam clearing,Hot water and caustic chemical sprayed worker during clog clearing,not mentioned,not mentioned,not mentioned,Substance or energy exposure,batch review
+2024043312,True,relevant,maintenance,Metal coupling fragment flew off and struck worker during repair preparation,clearly stated,not mentioned,not mentioned,Falling or ejected object,batch review
+20241211375,True,relevant,maintenance,Finger pinched between assembly fixture and limiter while repositioning limiter,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024087284,True,relevant,cleaning,Rag pulled into roller and fingers caught between cylinders during cleaning preparation,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024065164,True,relevant,maintenance,Turning belt caught finger against motor pulley during tension check,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024065481,True,relevant,cleaning,Slicer started during cleaning and blade injured finger,clearly stated,not mentioned,not mentioned,Part contact,batch review
+2024087334,True,out of scope,,,,,,,batch review
+2024087851,True,relevant,maintenance,Valve rolled and closed on finger during pneumatic valve service,clearly stated,clearly stated,not mentioned,"Caught, pulled in, or crushed",batch review
+20241110640,True,relevant,cleaning,Hot water burst from filter housing when clamp was removed,not mentioned,clearly stated,not mentioned,Substance or energy exposure,batch review
+2024043148,True,relevant,jam clearing,Hand caught by plunger during jam clearing,not mentioned,not mentioned,clearly stated,"Caught, pulled in, or crushed",batch review
+2024054405,True,relevant,maintenance,Fingers caught in bagger chain while adjusting its cover,not mentioned,not mentioned,mentioned but unclear,"Caught, pulled in, or crushed",batch review
+2024098193,True,relevant,maintenance,Jump from top of blender after losing balance during maintenance access,not mentioned,not mentioned,not mentioned,Fall,batch review
+2024109311,True,relevant,jam clearing,Finger contacted stationary slitter blade while removing jammed paper,clearly stated,not mentioned,not mentioned,Part contact,batch review
+2024076318,True,relevant,maintenance,Wire rope pulled hand into sheave during crane disassembly,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024065070,True,relevant,maintenance,Fingers pinched between blades while manually rotating them to set gap,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024053930,True,relevant,maintenance,Hand crushed between pipe wrench and conveyor holder while restraining belt,mentioned but unclear,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024098955,True,relevant,maintenance,Towel caught in roller and pulled arm in during inspection,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241110631,True,out of scope,,,,,,,batch review
+2024010134,True,relevant,jam clearing,Descending piston struck finger during jam removal,clearly stated,not mentioned,clearly stated,Part contact,batch review
+2024065351,True,relevant,maintenance,Equipment lowered and finger caught between chain and pulley,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024098375,True,relevant,maintenance,Moving equipment crushed finger during tailstock installation,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024076778,True,relevant,maintenance,Machine part fell onto worker's head during repair,clearly stated,not mentioned,not mentioned,Falling or ejected object,batch review
+2024087873,True,relevant,maintenance,"Finger injured by cutter, specific contact mechanism unclear",not mentioned,not mentioned,not mentioned,Unclear,batch review
+2024054329,True,relevant,maintenance,Pipe burst and sprayed nitric acid after pump started during troubleshooting,clearly stated,not mentioned,not mentioned,Substance or energy exposure,batch review
+2024010262,True,relevant,maintenance,Hand pulled into drawing machine and fingers caught in belt,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241110935,True,out of scope,,,,,,,batch review
+2024032245,True,relevant,cleaning,Spark contacted shirt while worker cleaned standpipe,not mentioned,not mentioned,not mentioned,Substance or energy exposure,batch review
+2024021139,True,relevant,maintenance,Gear caught finger while worker investigated machine vibration,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241211521,True,relevant,jam clearing,Pneumatic butterfly valve crushed finger while material was being cleared,not mentioned,not mentioned,clearly stated,"Caught, pulled in, or crushed",batch review
+2024087900,True,relevant,maintenance,Binder machine engaged and pulled arm in while oil line was being bled,clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024065564,True,relevant,maintenance,"Sheet roller shifted and fell during replacement, injuring finger and thigh",clearly stated,not mentioned,not mentioned,Falling or ejected object,batch review
+20241110600,True,relevant,maintenance,Electric shock while holding TIG torch during troubleshooting,not mentioned,not mentioned,not mentioned,Substance or energy exposure,batch review
+2024021452,True,relevant,cleaning,Hand entangled in steel coil press during cleaning,not mentioned,clearly stated,not mentioned,"Caught, pulled in, or crushed",batch review
+2024065534,True,relevant,jam clearing,Finger crushed while unjamming a spout inside an opened enclosure,not mentioned,not mentioned,clearly stated,"Caught, pulled in, or crushed",batch review
+2024065110,True,relevant,cleaning,Ribbon in machine discharge section caught finger during cleaning,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024087194,True,relevant,cleaning,Hand pulled between metal rollers during cleaning,not mentioned,not mentioned,clearly stated,"Caught, pulled in, or crushed",batch review
+2024032623,True,relevant,maintenance,Blade caught finger while worker investigated sugar feed problem,not mentioned,not mentioned,clearly stated,"Caught, pulled in, or crushed",batch review
+20241211490,True,relevant,jam clearing,Hand contacted blade while removing stuck fish,not mentioned,not mentioned,not mentioned,Part contact,batch review
+2024043530,True,unclear,,,,,,,batch review
+20241111015,True,relevant,maintenance,Finger pinched between safety pin and hydraulic motor during alignment,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024075881,True,relevant,jam clearing,"Tool snagged on blade and jerked, pinching finger against chute",not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241211464,True,relevant,cleaning,Finger caught and pulled between rollers while inspecting and wiping rotor,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024054612,True,relevant,maintenance,"Glove caught by rotating part, pinching hand while adjusting switch",clearly stated,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024099055,True,relevant,cleaning,Worker stepped into grate opening while cleaning shavings from machine,not mentioned,not mentioned,not mentioned,Fall,batch review
+20241010166,True,relevant,jam clearing,Loading ramp fell on hand while worker dislodged it,clearly stated,not mentioned,not mentioned,Falling or ejected object,batch review
+2024109530,True,relevant,maintenance,Hand contacted winder belt and was pulled into steel roller during nozzle adjustment,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+2024088047,True,relevant,jam clearing,Thumb caught in nip point between belt and drive gear during jam clearing,not mentioned,not mentioned,not mentioned,"Caught, pulled in, or crushed",batch review
+20241110857,False,out of scope,,,,,,,batch review
+2024010023,False,out of scope,,,,,,,batch review
+20241211262,False,out of scope,,,,,,,batch review
+2024087807,False,out of scope,,,,,,,batch review
+2024010633,False,out of scope,,,,,,,coached pilot
+2024010939,False,unclear,,,,,,,coached pilot
+2024010565,False,unclear,,,,,,,coached pilot
+20241110957,False,out of scope,,,,,,,batch review
+2024032698,False,out of scope,,,,,,,batch review
+2024021144,False,out of scope,,,,,,,batch review
+2024021074,False,unclear,,,,,,,batch review
+2024076926,False,unclear,,,,,,,batch review
+2024076599,False,relevant,maintenance,Spring-loaded overhead door broke loose and struck leg during damage assessment,clearly stated,not mentioned,not mentioned,,batch review
+20241111019,False,out of scope,,,,,,,batch review
+2024054106,False,relevant,maintenance,Finger pinched between pulley and belt during oven troubleshooting,not mentioned,not mentioned,not mentioned,,batch review
+2024032506,False,unclear,,,,,,,batch review
+20241110481,False,out of scope,,,,,,,batch review
+2024010830,False,out of scope,,,,,,,batch review
+2024064837,False,unclear,,,,,,,batch review
+2024099049,False,out of scope,,,,,,,batch review
+2024043553,False,out of scope,,,,,,,batch review
+2024043028,False,out of scope,,,,,,,batch review
+2024098918,False,out of scope,,,,,,,batch review
+2024087068,False,out of scope,,,,,,,batch review
+20241211354,False,out of scope,,,,,,,batch review
+20241211633,False,out of scope,,,,,,,batch review
+2024010404,False,unclear,,,,,,,batch review
+20241010146,False,out of scope,,,,,,,batch review
+20241211844,False,out of scope,,,,,,,batch review
+2024010531,False,out of scope,,,,,,,batch review

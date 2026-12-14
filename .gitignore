@@ -1,0 +1,25 @@
+# Private working context and archived material
+AGENTS.md
+**/AGENTS.md
+docs_local/
+**/docs_local/
+archive/
+data/raw/
+presentation/
+
+# Local environments, credentials, and caches
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.DS_Store
+.cache/
+tmp/
+*.log
+
+# Notebook PDFs are included in the A7 submission.
