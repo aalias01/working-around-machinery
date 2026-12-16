@@ -19,7 +19,7 @@ The derived input [reviewed_annotations.csv](data/input/reviewed_annotations.csv
 
 ## Reproducing the analysis
 
-The notebooks were run with Python 3.11 and the versions in [requirements.txt](requirements.txt). In a Python 3.11 environment, install the file with `python -m pip install -r requirements.txt`. Open JupyterLab from the project folder with `python -m jupyterlab` and run all cells in the [main notebook](notebooks/01_manufacturing_injuries.ipynb). The saved tables are embedded in the notebook. Both analysis figures are embedded and regenerated in `figures/`. The [annotation-preparation notebook](notebooks/00_annotation_preparation.ipynb) runs separately on the same inputs and shows how the review worksheet was prepared before analysis.
+The notebooks were run with Python 3.11 and the versions in [requirements.txt](requirements.txt). In a Python 3.11 environment, install the file with `python -m pip install -r requirements.txt`. Open JupyterLab from the project folder with `python -m jupyterlab` and run all cells in the [main notebook](notebooks/01_manufacturing_injuries.ipynb). The saved tables are embedded in the notebook. Running the notebook regenerates the sampling diagram and both findings figures in `figures/`. The [annotation-preparation notebook](notebooks/00_annotation_preparation.ipynb) runs separately on the same inputs and shows how the review worksheet was prepared before analysis.
 
 To check the original extraction, download the ZIP linked above, verify its SHA-256, and run `python scripts/prepare_cohort.py --source /path/to/January2015toNovember2025.zip`. The script regenerates the cohort CSV and source audit. The included annotations are the saved review decisions used by the notebooks.
 

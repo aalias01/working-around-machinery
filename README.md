@@ -16,7 +16,8 @@ I screened 2,853 OSHA manufacturing reports from 2024 and reviewed a random samp
 | --- | --- |
 | How I prepared and reviewed the 150-report worksheet | [Preparation notebook](notebooks/00_annotation_preparation.ipynb) · [Preparation PDF](notebooks/00_annotation_preparation.pdf) · [Annotation guide](analysis/annotation_guide.md) |
 | Inputs for both notebooks | [2024 study cohort (2,853 reports)](data/input/manufacturing_2024.csv) · [Reviewed annotations (150 reports)](data/input/reviewed_annotations.csv) |
-| Figures from the report | [Injury interactions by task](figures/interaction_by_task.png) · [Equipment details documented in the reports](figures/documentation_completeness.png) |
+| Figures from the report | [Sampling flow](figures/sampling_flow.png) · [Injury interactions by task](figures/interaction_by_task.png) · [Equipment details documented in the reports](figures/documentation_completeness.png) |
+| How I turned narrative details into labels | [Three examples (report PDF, page 13)](notebooks/01_manufacturing_injuries.pdf#page=13) |
 | How I extracted the study cohort | [Extraction script](scripts/prepare_cohort.py) · [Source audit](data/processed/source_audit.json) |
 | How I selected reports for review | [Screening rule](analysis/screening_rule.json) · [Sampling code](scripts/sampling.py) |
 | How to rerun the analysis | [Reproduction instructions](DATA_SOURCES.md#reproducing-the-analysis) · [Python dependencies](requirements.txt) |
